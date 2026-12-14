@@ -1,0 +1,11 @@
+2026-12-05
+
+Agrega una función PixieHtmlView1.Document.GetInnerHtml que devuelva el código HTML de todo el contenido de un elemento identificado por su id, tal como se realiza a la inversa cuando se le quiere asignar en la función SetInnerHtml que sí ya existe, ejemplo:
+
+PixieHtmlView1.Document.SetInnerHtml(PixieHtmlView1.Document.GetElementById('Contenido'),'<h3>Mostrar HTML Configuración</h3>');
+
+La idea es tratar de salvar en una variable declarada por el usuario en el código todo el contenido HTML, values y estados (checkboxes) y que luego se pueda restablecer. Como hace React en el manejo del DOM
+
+
+=====================
+Agrega implementación para poder utilizar los elementos <fieldset><legend>, <datalist><option>, <optgroup><option> y <select><option>
